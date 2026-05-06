@@ -10,15 +10,15 @@ This repository contains a work experience certificate document.
 
 Based on the available file, this is a work experience certificate issued for professional employment/service confirmation.
 
-### Key Information (to verify/update)
+### Key Information
 
 - **Company/Organization:** KodeSolution
 - **Document Type:** Work Experience Certificate
 - **Issue Date:** 06/05/2026
-- **Employee Name:** _[Add Name]_
-- **Designation/Role:** _[Add Role]_
-- **Employment Duration:** _[Add Duration]_
-- **Department/Team:** _[Add Department]_
+- **Employee Name:** Md Abu Bakker Siddik
+- **Designation/Role:** Senior WordPress Developer
+- **Employment Duration:** January 2024 - Present (currently employed)
+- **Department/Team:** Core Development Team
 
 ## Purpose
 
@@ -31,5 +31,4 @@ This certificate can be used as supporting documentation for:
 
 ## Note
 
-The PDF appears to be scanned/image-based, so full text could not be auto-extracted.  
-Please update the placeholder fields above based on the exact certificate content.
+Certificate details were verified from the scanned PDF content.
